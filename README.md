@@ -1,2 +1,196 @@
-# ngram-labor-market-analysis
-Comparing Google Books Ngram trends with US labor market demand
+# From Business Intelligence to Data Science
+
+### An Exploratory Analysis of Literary Terminology and Labor Market Demand
+
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-purple)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DataInfamous/ngram-labor-market-analysis/blob/main/notebooks/ngram_vs_labor_market_analysis.ipynb)
+
+## Project Overview
+
+This project investigates the historical evolution of three prominent terms within the data industry:
+
+- Business Intelligence
+- Data Analytics
+- Data Science
+
+Using Google Books Ngram data, this exploratory analysis examines changes in terminology frequency between 1950 and 2022.
+
+The broader objective is to determine whether changes in published terminology correspond with changes in labor market demand or primarily reflect shifts in professional naming conventions, technological capabilities, and industry terminology.
+
+## Research Questions
+
+1. How has the prevalence of data-related terminology changed over time?
+2. Does declining literary frequency indicate declining occupational relevance?
+3. Are emerging terms replacing existing disciplines or representing new capabilities?
+4. How closely do literary trends correspond with changes in employer demand?
+5. Do correlations remain strong when examining annual changes rather than absolute levels?
+
+## Data Sources
+
+### Google Books Ngram Viewer
+
+- Source: https://books.google.com/ngrams/
+- Corpus: English
+- Date range: 1950–2022
+- Case-insensitive: Enabled
+- Smoothing: 0
+- Annual observations: 73
+- Cleaned dataset dimensions: 73 rows × 4 columns
+
+### OECD Labor Market Data — Planned
+
+The next phase will incorporate occupational job posting data from the OECD's *Skills for the Digital Transition: Assessing Recent Trends Using Big Data*.
+
+https://doi.org/10.1787/38c36777-en
+
+The employment comparison period will focus on 2012–2021, subject to data availability and verification.
+
+## Methodology
+
+### 1. Data Acquisition
+
+Python's `requests` library retrieves historical terminology frequencies from the Google Books Ngram JSON endpoint.
+
+### 2. Data Cleaning
+
+The original response contains multiple capitalization variants. The analysis retains the case-insensitive aggregate series for each term and standardizes column names using Pandas.
+
+### 3. Exploratory Data Analysis
+
+Historical frequencies are visualized using Matplotlib to identify long-term trends, changes in terminology prevalence, and emerging patterns.
+
+### 4. Normalization
+
+To compare relative growth across terms with different starting frequencies, the analysis establishes 2012 as the baseline year.
+
+**Growth Index = (Current Frequency / 2012 Frequency) × 100**
+
+### 5. Comparative Statistical Analysis — Planned
+
+The next phase will align Ngram frequencies with occupational job posting data and evaluate:
+
+- Pearson correlation
+- Spearman rank correlation
+- Annual percentage changes
+- Sensitivity to baseline selection
+- Potential spurious correlations caused by shared temporal trends
+
+## Preliminary Findings
+
+The completed Ngram analysis produced the following indexed results:
+
+| Terminology | 2012 Index | 2019 Index | 2021 Index | Change 2012–2021 |
+|---|---:|---:|---:|---:|
+| Business Intelligence | 100 | 62.20 | 73.82 | −26.18% |
+| Data Analytics | 100 | 2,670.16 | 3,962.98 | +3,862.98% |
+| Data Science | 100 | 6,279.68 | 9,960.78 | +9,860.78% |
+
+The results indicate substantial growth in the relative literary frequency of data analytics and data science, while business intelligence declined relative to its 2012 baseline.
+
+Data science experienced the greatest proportional growth, although its relatively low starting frequency contributes to the magnitude of this increase.
+
+These findings describe changes in published terminology and do not independently establish changes in employment demand.
+
+## Limitations
+
+- Google Books represents published literature rather than the labor market.
+- Changes in corpus composition may influence observed terminology frequencies.
+- Low baseline frequencies can exaggerate proportional growth.
+- Professional terminology and occupational classifications are not necessarily equivalent.
+- Shared temporal trends can produce misleading correlations.
+- Correlation does not establish causation.
+- The English-language literary corpus and U.S. employment data represent different populations.
+
+## Technologies
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming and analysis |
+| Pandas | Data cleaning and transformation |
+| Requests | Data acquisition |
+| Matplotlib | Data visualization |
+| Jupyter Notebook | Reproducible analysis |
+| Google Colab | Interactive execution |
+| GitHub | Version control and documentation |
+
+## Repository Structure
+
+- `notebooks/` — Jupyter analysis notebook
+- `data/` — Dataset documentation and provenance
+- `figures/` — Visualization directory
+- `requirements.txt` — Python dependencies
+- `README.md` — Project documentation
+- `LICENSE` — MIT license
+
+## Reproducibility
+
+Clone the repository:
+
+`git clone https://github.com/DataInfamous/ngram-labor-market-analysis.git`
+
+Navigate to the project directory:
+
+`cd ngram-labor-market-analysis`
+
+Install dependencies:
+
+`pip install -r requirements.txt`
+
+Launch Jupyter:
+
+`jupyter notebook`
+
+Alternatively, open the notebook using the Google Colab link at the top of this page.
+
+Running the current notebook retrieves the Ngram data and generates the following files:
+
+- `ngram_data.csv`
+- `ngram_clean.csv`
+- `ngram_indexed.csv`
+
+Because the source corpus may be updated, future retrievals may produce slightly different results.
+
+## Future Development
+
+- [x] Retrieve Google Books Ngram data
+- [x] Clean and standardize terminology
+- [x] Generate historical frequency visualizations
+- [x] Normalize terminology growth
+- [ ] Acquire and validate OECD job posting data
+- [ ] Align literary and occupational datasets
+- [ ] Perform comparative statistical analysis
+- [ ] Evaluate temporal correlation and sensitivity
+- [ ] Publish final findings and visualizations
+
+## References
+
+Google. (n.d.). *Google Books Ngram Viewer*. https://books.google.com/ngrams/
+
+OECD. (2022). *Skills for the digital transition: Assessing recent trends using big data*. OECD Publishing. https://doi.org/10.1787/38c36777-en
+
+Pechenick, E. A., Danforth, C. M., & Dodds, P. S. (2015). Characterizing the Google Books corpus: Strong limits to inferences of socio-cultural and linguistic evolution. *PLOS ONE, 10*(10), e0137041. https://doi.org/10.1371/journal.pone.0137041
+
+## AI Transparency
+
+Generative AI was used as a learning and development aid for research scaffolding, methodological discussion, and documentation assistance. The project emphasizes reproducibility, transparent methodology, and independent verification of analytical findings.
+
+## Author
+
+**Benjamyn Wilson**
+
+Bachelor of Science in Data Science — In Progress  
+University of Maryland Global Campus
+
+GitHub: [DataInfamous](https://github.com/DataInfamous)
+
+## License
+
+Original project code is released under the MIT License. Third-party datasets remain subject to their respective licensing and usage conditions.
+
+## Contributions
+
+Feedback, methodological critiques, and reproducibility checks are welcome. Interested researchers, students, and data professionals are encouraged to explore the notebook and submit suggestions through GitHub Issues.
