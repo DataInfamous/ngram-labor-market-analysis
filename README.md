@@ -159,7 +159,9 @@ The expanded notebook generates nine charts and four CSVs in its working directo
 
 The [validation script](scripts/validate_ngram.py) retrieves the live Google Books Ngram data using the Phase 2 notebook's exact settings and compares its 2012 and 2022 results with the [committed summary](data/ngram_expanded_summary.csv). [GitHub Actions](../../actions/workflows/ngram-validation.yml) executes this test and uploads comparison artifacts; any material mismatch requires inspection rather than an automatic overwrite of published data.
 
-The original uploaded 123-row cleaned dataset was independently recalculated and agrees with the published summary within floating-point precision. That check is distinct from a fresh live endpoint retrieval.
+**Live rerun verified (November 30, 2026):** [GitHub Actions validation run #46476507321](../../actions/runs/46476507321) completed successfully. Google returned 123 annual rows for all eight series (1900–2022), and comparison against the published 2012 and 2022 summary showed **zero differences** in baseline frequency, final frequency, growth multiple, and percentage change. The workflow also archived the live cleaned data and a difference report.
+
+The originally uploaded 123-row cleaned dataset was separately recalculated and agrees with the published summary within floating-point precision. The automated check currently compares the published summary's endpoints, not every historical point against a committed time-series snapshot.
 
 Phase 3 will compare terminology with independently verified occupational job posting data.
 
