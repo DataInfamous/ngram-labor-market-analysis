@@ -1,0 +1,5 @@
+pandas>=2.1,<4
+matplotlib>=3.8,<4
+requests>=2.31,<3
+jupyter>=1,<2
+scipy>=1.11,<2
