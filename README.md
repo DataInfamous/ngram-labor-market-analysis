@@ -95,6 +95,22 @@ Data science experienced the greatest proportional growth, although its relative
 
 These findings describe changes in published terminology and do not independently establish changes in employment demand.
 
+### Historical Terminology Frequency (1950–2022)
+
+![Historical Frequency of Data Terminology](figures/Historical%20Frequency%20Of%20Data%20Terminology.png)
+
+*Figure 1. Relative frequency of the three terms in the English-language Google Books corpus, without smoothing.*
+
+Business intelligence gained prominence during the 1990s and peaked around 2012. Data analytics and data science subsequently surpassed it during the mid-to-late 2010s. Data analytics has the highest absolute frequency at the end of the observed period.
+
+### Normalized Growth Index (2012–2021)
+
+![Ngram Growth Index](figures/Ngram%20Growth%20Index%20%282012%20%3D100%29.png)
+
+*Figure 2. Each series is normalized to its own 2012 frequency (2012 = 100). The dashed line marks the baseline.*
+
+Data science shows the largest proportional increase despite having a lower absolute frequency than data analytics at the end of the period. The indexed values are relative growth measures, not counts of books or jobs.
+
 ## Limitations
 
 - Google Books represents published literature rather than the labor market.
@@ -146,7 +162,7 @@ Launch Jupyter:
 
 Alternatively, open the notebook using the Google Colab link at the top of this page.
 
-Running the current notebook retrieves the Ngram data and generates the following files:
+Running the current notebook retrieves the Ngram data and generates the following files in the notebook's working directory:
 
 - `ngram_data.csv`
 - `ngram_clean.csv`
