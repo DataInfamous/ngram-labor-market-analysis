@@ -139,7 +139,27 @@ Data analysis and statistical analysis grew alongside newer terminology. Compute
 
 These are stratified comparisons of overlapping terms, not a mathematical disaggregation into mutually exclusive categories. The growth ratios were recalculated from the supplied 123-row CSV; no missing values were found.
 
-The expanded notebook generates nine charts and four CSVs in its working directory, and optionally downloads a ZIP in Colab. The committed notebook is a source-only version with saved outputs removed and a portable archive step. The [statistical summary CSV](data/ngram_expanded_summary.csv) is available, including baseline and final frequencies, growth multiples, and percentage changes. The expanded cleaned time series and PNG files have not yet been uploaded to the repository. Live endpoint execution has not been independently repeated.
+The expanded notebook generates nine charts and four CSVs in its working directory, and optionally downloads a ZIP in Colab. The committed notebook is a source-only version with saved outputs removed and a portable archive step. The [statistical summary CSV](data/ngram_expanded_summary.csv) is available, including baseline and final frequencies, growth multiples, and percentage changes. All **nine expanded PNGs are committed** in [figures/](figures/). The full expanded cleaned time series has not yet been committed.
+
+### Expanded visualizations
+
+![Terminology comparison](figures/terminology_evolution.png)
+
+*Absolute relative frequency of data analysis, data analytics, and data science, 1900–2022.*
+
+![Terminology growth indexed to 2012](figures/terminology_evolution_indexed_2012.png)
+
+*Proportional growth in the three terminology series, each normalized to its 2012 baseline. Large percentage increases partly reflect very small starting frequencies.*
+
+![Computing terminology](figures/computing_evolution.png)
+
+*Computer science, machine learning, and data science in the same corpus. Term frequencies cannot be interpreted directly as workforce counts.*
+
+### Independent verification
+
+The [validation script](scripts/validate_ngram.py) retrieves the live Google Books Ngram data using the Phase 2 notebook's exact settings and compares its 2012 and 2022 results with the [committed summary](data/ngram_expanded_summary.csv). [GitHub Actions](../../actions/workflows/ngram-validation.yml) executes this test and uploads comparison artifacts; any material mismatch requires inspection rather than an automatic overwrite of published data.
+
+The original uploaded 123-row cleaned dataset was independently recalculated and agrees with the published summary within floating-point precision. That check is distinct from a fresh live endpoint retrieval.
 
 Phase 3 will compare terminology with independently verified occupational job posting data.
 
