@@ -111,6 +111,27 @@ Business intelligence gained prominence during the 1990s and peaked around 2012.
 
 Data science shows the largest proportional increase despite having a lower absolute frequency than data analytics at the end of the period. The indexed values are relative growth measures, not counts of books or jobs.
 
+## Phase 2 — Expanded terminology analysis (1900–2022)
+
+The expanded analysis compares eight terms across 123 annual observations, with no missing values in the supplied cleaned dataset. It examines overlapping statistical, computing, and business terminology rather than assuming mutually exclusive disciplines.
+
+| Term | 2012–2022 growth multiple |
+|---|---:|
+| Data Science | 118.05× |
+| Data Analytics | 42.33× |
+| Machine Learning | 10.59× |
+| Business Analytics | 3.01× |
+| Data Analysis | 1.65× |
+| Statistical Analysis | 1.18× |
+| Computer Science | 1.00× |
+| Business Intelligence | 0.65× |
+
+Data analysis and statistical analysis grew alongside newer terminology. Computer science remained approximately stable, while business intelligence declined. These patterns are consistent with coexistence and possible disciplinary convergence, but cannot establish occupational substitution or causation. Early occurrences may reflect different meanings or corpus metadata errors; low baselines amplify growth ratios.
+
+The expanded notebook generates nine charts: one overall historical chart, four grouped historical charts, and four grouped indexed charts. The expanded dataset and chart files were generated locally; repository upload is pending.
+
+Phase 3 will compare terminology with independently verified occupational job posting data.
+
 ## Limitations
 
 - Google Books represents published literature rather than the labor market.
