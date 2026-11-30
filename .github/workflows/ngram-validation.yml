@@ -1,0 +1,28 @@
+name: Validate Ngram against Google Books
+
+on:
+  push:
+    paths:
+      - '.github/workflows/ngram-validation.yml'
+      - 'scripts/validate_ngram.py'
+      - 'data/ngram_expanded_summary.csv'
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests
+      - name: Fetch live Ngram series and compare results
+        run: python scripts/validate_ngram.py
+      - name: Upload results even if validation fails
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ngram-live-validation
+          path: validation-output/
+          if-no-files-found: warn
