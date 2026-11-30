@@ -128,7 +128,18 @@ The expanded analysis compares eight terms across 123 annual observations, with 
 
 Data analysis and statistical analysis grew alongside newer terminology. Computer science remained approximately stable, while business intelligence declined. These patterns are consistent with coexistence and possible disciplinary convergence, but cannot establish occupational substitution or causation. Early occurrences may reflect different meanings or corpus metadata errors; low baselines amplify growth ratios.
 
-The expanded notebook generates nine charts: one overall historical chart, four grouped historical charts, and four grouped indexed charts. The expanded dataset and chart files were generated locally; repository upload is pending.
+[Phase 2 notebook](notebooks/ngram_terminology_evolution_analysis.ipynb) · [Open in Colab](https://colab.research.google.com/github/DataInfamous/ngram-labor-market-analysis/blob/main/notebooks/ngram_terminology_evolution_analysis.ipynb)
+
+### Findings by conceptual group
+
+- **Data terminology:** Data analysis increased 65.4%, alongside data analytics and data science. In 2022, data analysis remained more frequent (6.889 occurrences per million n-grams) than data analytics (2.668) or data science (2.284).
+- **Computing:** Computer science changed by −0.3%, while machine learning grew 10.59-fold and reached 18.279 occurrences per million n-grams in 2022.
+- **Business:** Business intelligence declined 34.9%, while business analytics grew 3.01-fold. This is compatible with changing terminology but does not demonstrate replacement.
+- **Statistical foundations:** Statistical analysis grew 17.7%, indicating continued use alongside newer labels.
+
+These are stratified comparisons of overlapping terms, not a mathematical disaggregation into mutually exclusive categories. The growth ratios were recalculated from the supplied 123-row CSV; no missing values were found.
+
+The expanded notebook generates nine charts and three CSVs in its working directory, and optionally downloads a ZIP in Colab. The committed notebook is a source-only version with saved outputs removed and a portable archive step. The supplied expanded CSV and PNG files have not yet been uploaded to the repository. Live endpoint execution has not been independently repeated.
 
 Phase 3 will compare terminology with independently verified occupational job posting data.
 
