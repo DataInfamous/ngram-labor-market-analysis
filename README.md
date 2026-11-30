@@ -139,7 +139,7 @@ Data analysis and statistical analysis grew alongside newer terminology. Compute
 
 These are stratified comparisons of overlapping terms, not a mathematical disaggregation into mutually exclusive categories. The growth ratios were recalculated from the supplied 123-row CSV; no missing values were found.
 
-The expanded notebook generates nine charts and three CSVs in its working directory, and optionally downloads a ZIP in Colab. The committed notebook is a source-only version with saved outputs removed and a portable archive step. The supplied expanded CSV and PNG files have not yet been uploaded to the repository. Live endpoint execution has not been independently repeated.
+The expanded notebook generates nine charts and four CSVs in its working directory, and optionally downloads a ZIP in Colab. The committed notebook is a source-only version with saved outputs removed and a portable archive step. The [statistical summary CSV](data/ngram_expanded_summary.csv) is available, including baseline and final frequencies, growth multiples, and percentage changes. The expanded cleaned time series and PNG files have not yet been uploaded to the repository. Live endpoint execution has not been independently repeated.
 
 Phase 3 will compare terminology with independently verified occupational job posting data.
 
