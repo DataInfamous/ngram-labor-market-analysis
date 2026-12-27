@@ -17,7 +17,7 @@ This project investigates the historical evolution of three prominent terms with
 - Data Analytics
 - Data Science
 
-Using Google Books Ngram data, this exploratory analysis examines changes in terminology frequency between 1950 and 2022.
+Using Google Books Ngram data, this exploratory analysis examines changes in terminology frequency between 1950 and 2022. Phase 3 compares those trends with US online job postings from 2012 to 2021.
 
 The broader objective is to determine whether changes in published terminology correspond with changes in labor market demand or primarily reflect shifts in professional naming conventions, technological capabilities, and industry terminology.
 
@@ -41,13 +41,19 @@ The broader objective is to determine whether changes in published terminology c
 - Annual observations: 73
 - Cleaned dataset dimensions: 73 rows × 4 columns
 
-### OECD Labor Market Data — Planned
+### OECD Labor Market Data (Phase 3)
 
-The next phase will incorporate occupational job posting data from the OECD's *Skills for the Digital Transition: Assessing Recent Trends Using Big Data*.
+- Source: OECD (2022), *Skills for the Digital Transition: Assessing Recent Trends Using Big Data*, https://doi.org/10.1787/38c36777-en
+- Units: annual count of US online job postings, 2012–2021
+- Underlying vendor: Lightcast
 
-https://doi.org/10.1787/38c36777-en
+| Book term | Closest OECD occupation | Source in the report |
+|---|---|---|
+| Data Science | Data Scientist | Annex Table 4.A.4 |
+| Data Analytics | Data / Data Mining Analyst | Annex Table 4.A.4 |
+| Business Intelligence | Business intelligence architect / developer | Traced from Figure 4.5, checked against Table 4.1 |
 
-The employment comparison period will focus on 2012–2021, subject to data availability and verification.
+The job titles are not exact matches for the book terms. See [data/README.md](data/README.md) for file descriptions, extraction accuracy, and licensing.
 
 ## Methodology
 
@@ -69,15 +75,15 @@ To compare relative growth across terms with different starting frequencies, the
 
 **Growth Index = (Current Frequency / 2012 Frequency) × 100**
 
-### 5. Comparative Statistical Analysis — Planned
+### 5. Comparative Statistical Analysis
 
-The next phase will align Ngram frequencies with occupational job posting data and evaluate:
+Phase 3 aligns Ngram frequencies with job posting data for 2012–2021 and evaluates:
 
-- Pearson correlation
-- Spearman rank correlation
-- Annual percentage changes
-- Sensitivity to baseline selection
-- Potential spurious correlations caused by shared temporal trends
+- Pearson and Spearman correlations on raw counts and on each occupation's share of all US online job postings
+- Annual percentage changes, log changes, and first differences
+- Linearly detrended series, to test for spurious correlations caused by shared trends
+- One-year leads and lags
+- Sensitivity to the baseline year, the pre-COVID period, and the earliest years
 
 ## Preliminary Findings
 
@@ -139,7 +145,7 @@ Data analysis and statistical analysis grew alongside newer terminology. Compute
 
 These are stratified comparisons of overlapping terms, not a mathematical disaggregation into mutually exclusive categories. The growth ratios were recalculated from the supplied 123-row CSV; no missing values were found.
 
-The expanded notebook generates nine charts and four CSVs in its working directory, and optionally downloads a ZIP in Colab. The committed notebook is a source-only version with saved outputs removed and a portable archive step. The [statistical summary CSV](data/ngram_expanded_summary.csv) is available, including baseline and final frequencies, growth multiples, and percentage changes. All **nine expanded PNGs are committed** in [figures/](figures/). The full expanded cleaned time series has not yet been committed.
+The expanded notebook generates nine charts and four CSVs in its working directory, and optionally downloads a ZIP in Colab. The committed notebook is a source-only version with saved outputs removed and a portable archive step. The [statistical summary CSV](data/ngram_expanded_summary.csv) is available, including baseline and final frequencies, growth multiples, and percentage changes. All **nine expanded PNGs are committed** in [figures/](figures/). The [full cleaned time series](data/ngram_expanded_clean.csv) is also committed.
 
 ### Expanded visualizations
 
@@ -163,7 +169,23 @@ The [validation script](scripts/validate_ngram.py) retrieves the live Google Boo
 
 The originally uploaded 123-row cleaned dataset was separately recalculated and agrees with the published summary within floating-point precision. The automated check currently compares the published summary's endpoints, not every historical point against a committed time-series snapshot.
 
-Phase 3 will compare terminology with independently verified occupational job posting data.
+## Phase 3: Book terms vs. US job postings (2012–2021)
+
+| Term | Book frequency | Job postings | Share of all postings | Raw correlation |
+|---|---:|---:|---:|---:|
+| Business Intelligence | −26.2% | +163.9% | −16.7% | r = −0.79 |
+| Data Analytics | +3,863.0% | +179.0% | −11.9% | r = +0.96 |
+| Data Science | +9,860.8% | +3,882.1% | +1,156.7% | r = +0.97 |
+
+*All changes are measured from 2012 to 2021. Low 2012 starting values inflate the largest percentages.*
+
+- **Business Intelligence:** Fewer book mentions did not mean fewer jobs. Mentions fell about 26% while job postings grew about 2.6 times.
+- **Data Analytics:** The strong raw correlation mostly reflects shared growth. It nearly disappears as a share of all postings (r = +0.08), and the detrended results are mixed.
+- **Data Science:** This is the strongest link of the three. It holds up in raw counts, share of postings, and yearly percentage changes, but it is partly driven by fast early growth and is not significant in first differences or detrended results.
+- **Timing:** No pair shows a statistically significant one-year lead or lag.
+- **Baseline year:** The share changes for Business Intelligence and Data Analytics are small and turn slightly positive when measured from 2013, so neither shows a clear direction.
+
+[Full write-up](docs/phase3_writeup.md) · [Phase 3 notebook](notebooks/phase3_ngram_vs_oecd_analysis.ipynb) · [Open in Colab](https://colab.research.google.com/github/DataInfamous/ngram-labor-market-analysis/blob/main/notebooks/phase3_ngram_vs_oecd_analysis.ipynb) · [All 60 test results](data/comparative_statistical_results.csv)
 
 ## Limitations
 
@@ -174,6 +196,9 @@ Phase 3 will compare terminology with independently verified occupational job po
 - Shared temporal trends can produce misleading correlations.
 - Correlation does not establish causation.
 - The English-language literary corpus and U.S. employment data represent different populations.
+- The Phase 3 comparison rests on only 10 yearly observations per series, and trending data can make p-values look stronger than they are.
+- The Business Intelligence job series was traced from a published chart, so its yearly values are approximate.
+- OECD cautions that early job posting counts may understate demand because online job portals were still relatively new.
 
 ## Technologies
 
@@ -182,6 +207,7 @@ Phase 3 will compare terminology with independently verified occupational job po
 | Python | Programming and analysis |
 | Pandas | Data cleaning and transformation |
 | Requests | Data acquisition |
+| SciPy | Statistical testing |
 | Matplotlib | Data visualization |
 | Jupyter Notebook | Reproducible analysis |
 | Google Colab | Interactive execution |
@@ -189,8 +215,10 @@ Phase 3 will compare terminology with independently verified occupational job po
 
 ## Repository Structure
 
-- `notebooks/` — Jupyter analysis notebook
-- `data/` — Dataset documentation and provenance
+- `notebooks/` — Jupyter analysis notebooks
+- `data/` — Datasets, results, and provenance
+- `scripts/` — Validation, extraction, and Phase 3 analysis scripts
+- `docs/` — Phase 3 write-up
 - `figures/` — Visualization directory
 - `requirements.txt` — Python dependencies
 - `README.md` — Project documentation
@@ -222,6 +250,10 @@ Running the current notebook retrieves the Ngram data and generates the followin
 - `ngram_clean.csv`
 - `ngram_indexed.csv`
 
+To reproduce the Phase 3 results from the repository root:
+
+`python3 scripts/run_phase3_analysis.py --ngram-csv data/ngram_expanded_clean.csv --data-dir data --out-dir data`
+
 Because the source corpus may be updated, future retrievals may produce slightly different results.
 
 ## Future Development
@@ -230,10 +262,10 @@ Because the source corpus may be updated, future retrievals may produce slightly
 - [x] Clean and standardize terminology
 - [x] Generate historical frequency visualizations
 - [x] Normalize terminology growth
-- [ ] Acquire and validate OECD job posting data
-- [ ] Align literary and occupational datasets
-- [ ] Perform comparative statistical analysis
-- [ ] Evaluate temporal correlation and sensitivity
+- [x] Acquire and validate OECD job posting data
+- [x] Align literary and occupational datasets
+- [x] Perform comparative statistical analysis
+- [x] Evaluate temporal correlation and sensitivity
 - [ ] Publish final findings and visualizations
 
 ## References
