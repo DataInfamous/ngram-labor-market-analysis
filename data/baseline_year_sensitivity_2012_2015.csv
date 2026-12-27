@@ -1,0 +1,13 @@
+Baseline_Year,Ngram_Term,OECD_Occupation,Ngram_2021_Idx,OECD_Raw_2021_Idx,OECD_Share_2021_Idx
+2012,Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),73.82,263.88,83.27
+2012,Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),3962.98,279.02,88.05
+2012,Data Science,Data Scientist (Exact 4.A.4),9960.78,3982.14,1256.66
+2013,Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),76.82,250.72,101.53
+2013,Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),1968.17,263.28,106.62
+2013,Data Science,Data Scientist (Exact 4.A.4),2256.53,1375.03,556.84
+2014,Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),96.21,229.19,97.58
+2014,Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),739.5,219.71,93.54
+2014,Data Science,Data Scientist (Exact 4.A.4),1169.49,755.19,321.54
+2015,Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),81.89,175.86,81.85
+2015,Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),449.73,195.34,90.92
+2015,Data Science,Data Scientist (Exact 4.A.4),666.12,351.56,163.62
