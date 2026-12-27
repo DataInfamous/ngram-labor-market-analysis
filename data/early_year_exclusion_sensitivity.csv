@@ -1,0 +1,19 @@
+Ngram_Term,OECD_Occupation,Measure,Period,n,df,Pearson_r,Pearson_p
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),YoY % change (raw counts),2013-2021,9,7,0.12247,0.753604
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),YoY % change (raw counts),2014-2021,8,6,0.118045,0.780713
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),YoY % change (raw counts),2015-2021,7,5,0.086087,0.854395
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),YoY % change (share of total US OJPs),2013-2021,9,7,0.043236,0.912057
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),YoY % change (share of total US OJPs),2014-2021,8,6,0.029853,0.944059
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),YoY % change (share of total US OJPs),2015-2021,7,5,0.078192,0.867663
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),YoY % change (raw counts),2013-2021,9,7,0.141164,0.717155
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),YoY % change (raw counts),2014-2021,8,6,0.205434,0.625511
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),YoY % change (raw counts),2015-2021,7,5,0.282182,0.539796
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),YoY % change (share of total US OJPs),2013-2021,9,7,0.28269,0.461095
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),YoY % change (share of total US OJPs),2014-2021,8,6,0.544531,0.162878
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),YoY % change (share of total US OJPs),2015-2021,7,5,0.461538,0.297182
+Data Science,Data Scientist (Exact 4.A.4),YoY % change (raw counts),2013-2021,9,7,0.868613,0.002375
+Data Science,Data Scientist (Exact 4.A.4),YoY % change (raw counts),2014-2021,8,6,0.708186,0.049321
+Data Science,Data Scientist (Exact 4.A.4),YoY % change (raw counts),2015-2021,7,5,0.661735,0.105437
+Data Science,Data Scientist (Exact 4.A.4),YoY % change (share of total US OJPs),2013-2021,9,7,0.794587,0.010512
+Data Science,Data Scientist (Exact 4.A.4),YoY % change (share of total US OJPs),2014-2021,8,6,0.802571,0.016502
+Data Science,Data Scientist (Exact 4.A.4),YoY % change (share of total US OJPs),2015-2021,7,5,0.744482,0.054931

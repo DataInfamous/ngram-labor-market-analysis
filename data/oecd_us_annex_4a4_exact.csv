@@ -1,0 +1,23 @@
+Group,Occupation,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021
+Computer and data analysts / administrators,Computer Scientist,4519,3679,4444,5314,4665,4226,5732,8273,7369,9844
+Computer and data analysts / administrators,Data Scientist,1260,3649,6644,14272,15749,19936,30696,42340,35123,50175
+Computer and data analysts / administrators,Systems Analyst,119301,117430,119985,129972,111126,108029,144642,172809,140069,167979
+Computer and data analysts / administrators,Cyber / Info. Security Eng. / Analyst,58911,64262,76568,108520,105548,103794,139203,167385,155028,176352
+Computer and data analysts / administrators,Database Administrator,89629,89426,82557,99783,89102,86519,99196,118055,95018,98032
+Computer and data analysts / administrators,Data Engineer,1524,2137,3204,7766,8019,10983,21973,36888,37729,47434
+Computer and data analysts / administrators,Data / Data Mining Analyst,33587,35595,42654,47974,46821,48228,72609,88304,74827,93714
+"Software developers, programmers and engineers",Software Developer / Eng.,549292,509986,495853,632326,564180,592382,820633,1061418,900090,1020960
+"Software developers, programmers and engineers",Computer Programmer,61812,61034,56354,61415,51130,50652,70470,83981,75912,80519
+"Software developers, programmers and engineers",Computer Systems Eng. / Architect,100702,95709,94884,120768,111560,118008,149323,187859,159677,174556
+"Software developers, programmers and engineers",Web Designer,12832,13364,9032,13059,8172,6259,9233,8536,6467,6983
+"Software developers, programmers and engineers",Web Developer,101336,95889,95644,118606,94251,90865,111788,123604,104056,119402
+"Software developers, programmers and engineers",UI / UX Designer / Developer,28207,30805,32474,40607,35727,36133,58565,72300,57397,70799
+"Software developers, programmers and engineers",Hardware Engineer,8658,7189,6284,7725,7552,8169,11120,13036,10299,11774
+ICT technicians and data entry clerks,Computer Support Specialist,128767,133355,127478,144758,150305,150215,205638,234241,210914,246179
+ICT technicians and data entry clerks,Computer Operator,3417,3526,3115,3639,3015,3113,3390,4607,5131,3291
+ICT technicians and data entry clerks,Data Entry Clerk,25127,34132,34770,37870,54172,59135,57583,68808,67350,67690
+ICT and HR managers / marketing specialists,Chief Information Officer / Director of IT,18308,17890,19750,21681,20331,18722,22664,28257,23804,38555
+ICT and HR managers / marketing specialists,Marketing Specialist,48751,53405,50306,61566,60844,54535,65095,77735,64679,101165
+ICT and HR managers / marketing specialists,Human Resources Manager,46381,54216,50883,70210,81233,67325,92998,113997,86897,126218
+Other,Rest of occupations,12818523,16873610,17827737,19284447,22087074,20833750,26909522,32774677,34152816,42478505
+Total,TOTAL,14260844,18300288,19240620,21032278,23710576,22470978,29102073,35487110,36470652,45190126

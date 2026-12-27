@@ -1,0 +1,61 @@
+Ngram_Term,OECD_Occupation,Test,Period,n,df,Pearson_r,Pearson_p,Spearman_rho,Spearman_p
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),Levels (raw counts),2012-2021,10,8,-0.791531,0.00637,-0.878788,0.000814
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),Levels (share of total US OJPs),2012-2021,10,8,-0.232431,0.518146,-0.248485,0.488776
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),YoY % change (raw counts),2013-2021,9,7,0.12247,0.753604,-0.016667,0.966055
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),YoY % change (share of total US OJPs),2013-2021,9,7,0.043236,0.912057,0.066667,0.86469
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),Delta log (raw counts),2013-2021,9,7,0.122009,0.754509,-0.016667,0.966055
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),Delta log (share of total US OJPs),2013-2021,9,7,0.021906,0.95539,0.066667,0.86469
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),First differences (raw counts),2013-2021,9,7,0.065736,0.866564,0.333333,0.380713
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),Linearly detrended residuals (raw),2012-2021,10,7,-0.005075,0.989662,0.175758,0.651039
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),Pre-COVID levels (raw counts),2012-2019,8,6,-0.779062,0.022692,-0.785714,0.020815
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),Pre-COVID YoY % change (raw counts),2013-2019,7,5,0.392842,0.383337,0.214286,0.644512
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),Lag -1 YoY % (OECD leads Ngram by 1 yr),2013-2021,8,6,-0.451245,0.261753,-0.357143,0.385121
+Business Intelligence,BI Architect / Developer (Fig 4.5 Vector),Lag +1 YoY % (Ngram leads OECD by 1 yr),2013-2021,8,6,-0.236602,0.572649,-0.047619,0.910849
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),Levels (raw counts),2012-2021,10,8,0.958271,1.3e-05,0.975758,1e-06
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),Levels (share of total US OJPs),2012-2021,10,8,0.080723,0.824565,0.030303,0.933773
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),YoY % change (raw counts),2013-2021,9,7,0.141164,0.717155,0.133333,0.732368
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),YoY % change (share of total US OJPs),2013-2021,9,7,0.28269,0.461095,0.233333,0.545699
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),Delta log (raw counts),2013-2021,9,7,0.218953,0.57139,0.133333,0.732368
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),Delta log (share of total US OJPs),2013-2021,9,7,0.270554,0.481355,0.233333,0.545699
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),First differences (raw counts),2013-2021,9,7,0.658001,0.054034,0.466667,0.205386
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),Linearly detrended residuals (raw),2012-2021,10,7,0.603439,0.085346,0.757576,0.018051
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),Pre-COVID levels (raw counts),2012-2019,8,6,0.934479,0.000669,0.97619,3.3e-05
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),Pre-COVID YoY % change (raw counts),2013-2019,7,5,-0.0672,0.886174,-0.321429,0.482072
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),Lag -1 YoY % (OECD leads Ngram by 1 yr),2013-2021,8,6,-0.288877,0.487735,-0.404762,0.319889
+Data Analytics,Data / Data Mining Analyst (Exact 4.A.4),Lag +1 YoY % (Ngram leads OECD by 1 yr),2013-2021,8,6,0.016364,0.969323,-0.214286,0.610344
+Data Science,Data Scientist (Exact 4.A.4),Levels (raw counts),2012-2021,10,8,0.970497,3e-06,0.987879,0.0
+Data Science,Data Scientist (Exact 4.A.4),Levels (share of total US OJPs),2012-2021,10,8,0.858275,0.001482,0.927273,0.000112
+Data Science,Data Scientist (Exact 4.A.4),YoY % change (raw counts),2013-2021,9,7,0.868613,0.002375,0.733333,0.024554
+Data Science,Data Scientist (Exact 4.A.4),YoY % change (share of total US OJPs),2013-2021,9,7,0.794587,0.010512,0.833333,0.005266
+Data Science,Data Scientist (Exact 4.A.4),Delta log (raw counts),2013-2021,9,7,0.809106,0.008257,0.733333,0.024554
+Data Science,Data Scientist (Exact 4.A.4),Delta log (share of total US OJPs),2013-2021,9,7,0.797138,0.010088,0.833333,0.005266
+Data Science,Data Scientist (Exact 4.A.4),First differences (raw counts),2013-2021,9,7,0.299948,0.432929,0.433333,0.243952
+Data Science,Data Scientist (Exact 4.A.4),Linearly detrended residuals (raw),2012-2021,10,7,0.491761,0.178759,0.454545,0.21899
+Data Science,Data Scientist (Exact 4.A.4),Pre-COVID levels (raw counts),2012-2019,8,6,0.986782,6e-06,1.0,0.0
+Data Science,Data Scientist (Exact 4.A.4),Pre-COVID YoY % change (raw counts),2013-2019,7,5,0.888541,0.007496,0.857143,0.013697
+Data Science,Data Scientist (Exact 4.A.4),Lag -1 YoY % (OECD leads Ngram by 1 yr),2013-2021,8,6,0.646431,0.08327,0.452381,0.260405
+Data Science,Data Scientist (Exact 4.A.4),Lag +1 YoY % (Ngram leads OECD by 1 yr),2013-2021,8,6,0.51079,0.195815,0.619048,0.101733
+Data Analysis,Data / Data Mining Analyst (Exact 4.A.4),Levels (raw counts),2012-2021,10,8,0.950182,2.5e-05,0.90303,0.000344
+Data Analysis,Data / Data Mining Analyst (Exact 4.A.4),Levels (share of total US OJPs),2012-2021,10,8,0.103212,0.776613,0.078788,0.828717
+Data Analysis,Data / Data Mining Analyst (Exact 4.A.4),YoY % change (raw counts),2013-2021,9,7,0.562699,0.114728,0.516667,0.15439
+Data Analysis,Data / Data Mining Analyst (Exact 4.A.4),YoY % change (share of total US OJPs),2013-2021,9,7,0.163588,0.674084,0.133333,0.732368
+Data Analysis,Data / Data Mining Analyst (Exact 4.A.4),Delta log (raw counts),2013-2021,9,7,0.558531,0.118034,0.516667,0.15439
+Data Analysis,Data / Data Mining Analyst (Exact 4.A.4),Delta log (share of total US OJPs),2013-2021,9,7,0.174315,0.653759,0.133333,0.732368
+Data Analysis,Data / Data Mining Analyst (Exact 4.A.4),First differences (raw counts),2013-2021,9,7,0.715831,0.0301,0.633333,0.067086
+Data Analysis,Data / Data Mining Analyst (Exact 4.A.4),Linearly detrended residuals (raw),2012-2021,10,7,0.666877,0.049769,0.709091,0.032436
+Data Analysis,Data / Data Mining Analyst (Exact 4.A.4),Pre-COVID levels (raw counts),2012-2019,8,6,0.930584,0.000793,0.833333,0.010176
+Data Analysis,Data / Data Mining Analyst (Exact 4.A.4),Pre-COVID YoY % change (raw counts),2013-2019,7,5,0.396075,0.379078,0.178571,0.701658
+Data Analysis,Data / Data Mining Analyst (Exact 4.A.4),Lag -1 YoY % (OECD leads Ngram by 1 yr),2013-2021,8,6,-0.402038,0.323469,-0.404762,0.319889
+Data Analysis,Data / Data Mining Analyst (Exact 4.A.4),Lag +1 YoY % (Ngram leads OECD by 1 yr),2013-2021,8,6,-0.244524,0.559466,-0.333333,0.419753
+Computer Science,Computer Scientist (Exact 4.A.4),Levels (raw counts),2012-2021,10,8,0.418695,0.228483,0.321212,0.365468
+Computer Science,Computer Scientist (Exact 4.A.4),Levels (share of total US OJPs),2012-2021,10,8,0.416943,0.230638,0.309091,0.384841
+Computer Science,Computer Scientist (Exact 4.A.4),YoY % change (raw counts),2013-2021,9,7,0.429603,0.248493,0.483333,0.18747
+Computer Science,Computer Scientist (Exact 4.A.4),YoY % change (share of total US OJPs),2013-2021,9,7,0.235781,0.541371,0.133333,0.732368
+Computer Science,Computer Scientist (Exact 4.A.4),Delta log (raw counts),2013-2021,9,7,0.397375,0.289574,0.483333,0.18747
+Computer Science,Computer Scientist (Exact 4.A.4),Delta log (share of total US OJPs),2013-2021,9,7,0.251074,0.51463,0.133333,0.732368
+Computer Science,Computer Scientist (Exact 4.A.4),First differences (raw counts),2013-2021,9,7,0.453559,0.220119,0.45,0.224216
+Computer Science,Computer Scientist (Exact 4.A.4),Linearly detrended residuals (raw),2012-2021,10,7,0.675539,0.045819,0.563636,0.113992
+Computer Science,Computer Scientist (Exact 4.A.4),Pre-COVID levels (raw counts),2012-2019,8,6,0.115196,0.785911,0.142857,0.735765
+Computer Science,Computer Scientist (Exact 4.A.4),Pre-COVID YoY % change (raw counts),2013-2019,7,5,0.315833,0.490163,0.357143,0.431611
+Computer Science,Computer Scientist (Exact 4.A.4),Lag -1 YoY % (OECD leads Ngram by 1 yr),2013-2021,8,6,-0.461721,0.249445,-0.285714,0.492726
+Computer Science,Computer Scientist (Exact 4.A.4),Lag +1 YoY % (Ngram leads OECD by 1 yr),2013-2021,8,6,0.383357,0.348525,0.309524,0.455645
