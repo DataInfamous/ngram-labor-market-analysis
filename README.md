@@ -171,6 +171,10 @@ The originally uploaded 123-row cleaned dataset was separately recalculated and 
 
 ## Phase 3: Book terms vs. US job postings (2012–2021)
 
+![Business Intelligence book mentions fell 26% while US job postings rose 164% from 2012 to 2021](figures/phase3_bi_mentions_vs_postings.png)
+
+*Business Intelligence book mentions and US job postings, each indexed to 2012. Postings are raw counts traced from a published chart; as a share of all US online postings, BI was roughly flat.*
+
 | Term | Book frequency | Job postings | Share of all postings | Raw correlation |
 |---|---:|---:|---:|---:|
 | Business Intelligence | −26.2% | +163.9% | −16.7% | r = −0.79 |
@@ -266,7 +270,7 @@ Because the source corpus may be updated, future retrievals may produce slightly
 - [x] Align literary and occupational datasets
 - [x] Perform comparative statistical analysis
 - [x] Evaluate temporal correlation and sensitivity
-- [ ] Publish final findings and visualizations
+- [x] Publish final findings and visualizations
 
 ## References
 
